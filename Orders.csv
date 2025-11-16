@@ -1,0 +1,501 @@
+﻿OrderID,OrderState,OrderCity,Year,Quarter,Month,Day,CustomerID
+B-25601,Gujarat,Ahmedabad,2018,Qtr 2,April,1,C005
+B-25602,Maharashtra,Pune,2018,Qtr 2,April,1,C004
+B-25603,Madhya Pradesh,Bhopal,2018,Qtr 2,April,3,C006
+B-25604,Rajasthan,Jaipur,2018,Qtr 2,April,3,C008
+B-25605,West Bengal,Kolkata,2018,Qtr 2,April,5,C009
+B-25606,Karnataka,Bangalore,2018,Qtr 2,April,6,C006
+B-25607,Jammu and Kashmir,Kashmir,2018,Qtr 2,April,6,C005
+B-25608,Tamil Nadu,Chennai,2018,Qtr 2,April,8,C007
+B-25609,Uttar Pradesh,Lucknow,2018,Qtr 2,April,9,C003
+B-25610,Bihar,Patna,2018,Qtr 2,April,9,C004
+B-25611,Kerala,Thiruvananthapuram,2018,Qtr 2,April,11,C004
+B-25612,Punjab,Chandigarh,2018,Qtr 2,April,12,C004
+B-25613,Haryana,Chandigarh,2018,Qtr 2,April,12,C009
+B-25614,Himachal Pradesh,Simla,2018,Qtr 2,April,13,C007
+B-25615,Sikkim,Gangtok,2018,Qtr 2,April,15,C009
+B-25616,Goa,Goa,2018,Qtr 2,April,15,C006
+B-25617,Nagaland,Kohima,2018,Qtr 2,April,17,C004
+B-25618,Andhra Pradesh,Hyderabad,2018,Qtr 2,April,18,C005
+B-25619,Gujarat,Ahmedabad,2018,Qtr 2,April,18,C001
+B-25620,Maharashtra,Pune,2018,Qtr 2,April,20,C007
+B-25621,Madhya Pradesh,Bhopal,2018,Qtr 2,April,20,C009
+B-25622,Rajasthan,Jaipur,2018,Qtr 2,April,22,C009
+B-25623,West Bengal,Kolkata,2018,Qtr 2,April,22,C009
+B-25624,Karnataka,Bangalore,2018,Qtr 2,April,22,C006
+B-25625,Jammu and Kashmir,Kashmir,2018,Qtr 2,April,23,C002
+B-25626,Maharashtra,Mumbai,2018,Qtr 2,April,23,C007
+B-25627,Madhya Pradesh,Indore,2018,Qtr 2,April,23,C006
+B-25628,Bihar,Patna,2018,Qtr 2,April,24,C003
+B-25629,Kerala,Thiruvananthapuram,2018,Qtr 2,April,24,C006
+B-25630,Punjab,Chandigarh,2018,Qtr 2,April,24,C007
+B-25631,Haryana,Chandigarh,2018,Qtr 2,April,24,C004
+B-25632,Himachal Pradesh,Simla,2018,Qtr 2,April,25,C005
+B-25633,Sikkim,Gangtok,2018,Qtr 2,April,26,C007
+B-25634,Goa,Goa,2018,Qtr 2,April,26,C009
+B-25635,Nagaland,Kohima,2018,Qtr 2,April,26,C007
+B-25636,Maharashtra,Mumbai,2018,Qtr 2,April,26,C006
+B-25637,Madhya Pradesh,Indore,2018,Qtr 2,April,26,C008
+B-25638,Maharashtra,Pune,2018,Qtr 2,April,26,C004
+B-25639,Madhya Pradesh,Bhopal,2018,Qtr 2,April,27,C007
+B-25640,Rajasthan,Jaipur,2018,Qtr 2,April,27,C007
+B-25641,West Bengal,Kolkata,2018,Qtr 2,April,27,C007
+B-25642,Karnataka,Bangalore,2018,Qtr 2,April,28,C008
+B-25643,Jammu and Kashmir,Kashmir,2018,Qtr 2,April,29,C001
+B-25644,Maharashtra,Mumbai,2018,Qtr 2,April,30,C005
+B-25645,Madhya Pradesh,Indore,2018,Qtr 2,May,1,C008
+B-25646,Bihar,Patna,2018,Qtr 2,May,1,C008
+B-25647,Kerala,Thiruvananthapuram,2018,Qtr 2,May,3,C005
+B-25648,Punjab,Chandigarh,2018,Qtr 2,May,4,C001
+B-25649,Haryana,Chandigarh,2018,Qtr 2,May,5,C007
+B-25650,Maharashtra,Mumbai,2018,Qtr 2,May,6,C004
+B-25651,Madhya Pradesh,Indore,2018,Qtr 2,May,7,C009
+B-25652,Goa,Goa,2018,Qtr 2,May,8,C009
+B-25653,Nagaland,Kohima,2018,Qtr 2,May,8,C005
+B-25654,Maharashtra,Mumbai,2018,Qtr 2,May,10,C005
+B-25655,Madhya Pradesh,Indore,2018,Qtr 2,May,11,C003
+B-25656,Maharashtra,Pune,2018,Qtr 2,May,11,C008
+B-25657,Madhya Pradesh,Bhopal,2018,Qtr 2,May,13,C005
+B-25658,Rajasthan,Jaipur,2018,Qtr 2,May,14,C005
+B-25659,West Bengal,Kolkata,2018,Qtr 2,May,15,C003
+B-25660,Karnataka,Bangalore,2018,Qtr 2,May,16,C002
+B-25661,Jammu and Kashmir,Kashmir,2018,Qtr 2,May,17,C002
+B-25662,Maharashtra,Mumbai,2018,Qtr 2,May,17,C006
+B-25663,Madhya Pradesh,Indore,2018,Qtr 2,May,19,C005
+B-25664,Bihar,Patna,2018,Qtr 2,May,20,C004
+B-25665,Kerala,Thiruvananthapuram,2018,Qtr 2,May,21,C001
+B-25666,Punjab,Chandigarh,2018,Qtr 2,May,22,C001
+B-25667,Haryana,Chandigarh,2018,Qtr 2,May,23,C008
+B-25668,Himachal Pradesh,Simla,2018,Qtr 2,May,24,C008
+B-25669,Sikkim,Gangtok,2018,Qtr 2,May,25,C001
+B-25670,Goa,Goa,2018,Qtr 2,May,25,C006
+B-25671,Nagaland,Kohima,2018,Qtr 2,May,27,C006
+B-25672,Andhra Pradesh,Hyderabad,2018,Qtr 2,May,28,C008
+B-25673,Gujarat,Ahmedabad,2018,Qtr 2,May,28,C007
+B-25674,Maharashtra,Pune,2018,Qtr 2,May,28,C007
+B-25675,Madhya Pradesh,Bhopal,2018,Qtr 2,May,31,C002
+B-25676,Rajasthan,Jaipur,2018,Qtr 2,June,1,C006
+B-25677,West Bengal,Kolkata,2018,Qtr 2,June,2,C006
+B-25678,Karnataka,Bangalore,2018,Qtr 2,June,3,C004
+B-25679,Maharashtra,Mumbai,2018,Qtr 2,June,4,C001
+B-25680,Madhya Pradesh,Indore,2018,Qtr 2,June,4,C005
+B-25681,Madhya Pradesh,Indore,2018,Qtr 2,June,4,C004
+B-25682,Bihar,Patna,2018,Qtr 2,June,7,C009
+B-25683,Kerala,Thiruvananthapuram,2018,Qtr 2,June,8,C008
+B-25684,Maharashtra,Mumbai,2018,Qtr 2,June,9,C009
+B-25685,Madhya Pradesh,Indore,2018,Qtr 2,June,10,C003
+B-25686,Himachal Pradesh,Simla,2018,Qtr 2,June,11,C004
+B-25687,Maharashtra,Mumbai,2018,Qtr 2,June,11,C007
+B-25688,Madhya Pradesh,Indore,2018,Qtr 2,June,11,C006
+B-25689,Maharashtra,Mumbai,2018,Qtr 2,June,14,C001
+B-25690,Madhya Pradesh,Indore,2018,Qtr 2,June,15,C009
+B-25691,Maharashtra,Mumbai,2018,Qtr 2,June,16,C008
+B-25692,Madhya Pradesh,Indore,2018,Qtr 2,June,17,C003
+B-25693,Madhya Pradesh,Bhopal,2018,Qtr 2,June,18,C005
+B-25694,Rajasthan,Jaipur,2018,Qtr 2,June,18,C004
+B-25695,West Bengal,Kolkata,2018,Qtr 2,June,18,C002
+B-25696,Karnataka,Bangalore,2018,Qtr 2,June,21,C009
+B-25697,Jammu and Kashmir,Kashmir,2018,Qtr 2,June,22,C003
+B-25698,Tamil Nadu,Chennai,2018,Qtr 2,June,23,C007
+B-25699,Uttar Pradesh,Lucknow,2018,Qtr 2,June,24,C005
+B-25700,Maharashtra,Mumbai,2018,Qtr 2,June,25,C007
+B-25701,Madhya Pradesh,Indore,2018,Qtr 2,June,26,C004
+B-25702,Maharashtra,Mumbai,2018,Qtr 2,June,27,C003
+B-25703,Madhya Pradesh,Indore,2018,Qtr 2,June,28,C008
+B-25704,Maharashtra,Mumbai,2018,Qtr 2,June,29,C004
+B-25705,Madhya Pradesh,Indore,2018,Qtr 2,June,30,C001
+B-25706,Goa,Goa,2018,Qtr 3,July,1,C008
+B-25707,Maharashtra,Mumbai,2018,Qtr 3,July,1,C008
+B-25708,Madhya Pradesh,Indore,2018,Qtr 3,July,1,C003
+B-25709,Madhya Pradesh,Indore,2018,Qtr 3,July,1,C005
+B-25710,Maharashtra,Pune,2018,Qtr 3,July,5,C003
+B-25711,Madhya Pradesh,Bhopal,2018,Qtr 3,July,6,C003
+B-25712,Rajasthan,Jaipur,2018,Qtr 3,July,7,C005
+B-25713,West Bengal,Kolkata,2018,Qtr 3,July,8,C006
+B-25714,Karnataka,Bangalore,2018,Qtr 3,July,9,C004
+B-25715,Jammu and Kashmir,Kashmir,2018,Qtr 3,July,10,C003
+B-25716,Tamil Nadu,Chennai,2018,Qtr 3,July,11,C007
+B-25717,Uttar Pradesh,Lucknow,2018,Qtr 3,July,12,C008
+B-25718,Maharashtra,Mumbai,2018,Qtr 3,July,12,C001
+B-25719,Madhya Pradesh,Indore,2018,Qtr 3,July,12,C006
+B-25720,Punjab,Chandigarh,2018,Qtr 3,July,15,C003
+B-25721,Haryana,Chandigarh,2018,Qtr 3,July,16,C004
+B-25722,Himachal Pradesh,Simla,2018,Qtr 3,July,17,C007
+B-25723,Maharashtra,Mumbai,2018,Qtr 3,July,18,C002
+B-25724,Madhya Pradesh,Indore,2018,Qtr 3,July,19,C009
+B-25725,Nagaland,Kohima,2018,Qtr 3,July,20,C001
+B-25726,Maharashtra,Mumbai,2018,Qtr 3,July,21,C009
+B-25727,Madhya Pradesh,Indore,2018,Qtr 3,July,22,C009
+B-25728,Maharashtra,Pune,2018,Qtr 3,July,22,C005
+B-25729,Madhya Pradesh,Bhopal,2018,Qtr 3,July,22,C004
+B-25730,Rajasthan,Jaipur,2018,Qtr 3,July,22,C002
+B-25731,West Bengal,Kolkata,2018,Qtr 3,July,26,C006
+B-25732,Karnataka,Bangalore,2018,Qtr 3,July,27,C003
+B-25733,Maharashtra,Mumbai,2018,Qtr 3,July,28,C004
+B-25734,Madhya Pradesh,Indore,2018,Qtr 3,July,29,C006
+B-25735,Uttar Pradesh,Lucknow,2018,Qtr 3,July,30,C001
+B-25736,Maharashtra,Mumbai,2018,Qtr 3,July,31,C005
+B-25737,Madhya Pradesh,Indore,2018,Qtr 3,August,1,C009
+B-25738,Punjab,Chandigarh,2018,Qtr 3,August,2,C007
+B-25739,Haryana,Chandigarh,2018,Qtr 3,August,3,C001
+B-25740,Maharashtra,Mumbai,2018,Qtr 3,August,3,C001
+B-25741,Madhya Pradesh,Indore,2018,Qtr 3,August,3,C006
+B-25742,Goa,Goa,2018,Qtr 3,August,3,C004
+B-25743,Nagaland,Kohima,2018,Qtr 3,August,7,C003
+B-25744,Andhra Pradesh,Hyderabad,2018,Qtr 3,August,8,C009
+B-25745,Gujarat,Ahmedabad,2018,Qtr 3,August,9,C005
+B-25746,Maharashtra,Pune,2018,Qtr 3,August,10,C004
+B-25747,Madhya Pradesh,Bhopal,2018,Qtr 3,August,11,C009
+B-25748,Rajasthan,Jaipur,2018,Qtr 3,August,12,C003
+B-25749,Maharashtra,Mumbai,2018,Qtr 3,August,13,C008
+B-25750,Madhya Pradesh,Indore,2018,Qtr 3,August,14,C003
+B-25751,Maharashtra,Mumbai,2018,Qtr 3,August,14,C008
+B-25752,Madhya Pradesh,Indore,2018,Qtr 3,August,14,C004
+B-25753,Uttar Pradesh,Lucknow,2018,Qtr 3,August,17,C001
+B-25754,Bihar,Patna,2018,Qtr 3,August,18,C007
+B-25755,Kerala,Thiruvananthapuram,2018,Qtr 3,August,19,C008
+B-25756,Maharashtra,Mumbai,2018,Qtr 3,August,20,C005
+B-25757,Madhya Pradesh,Indore,2018,Qtr 3,August,21,C006
+B-25758,Himachal Pradesh,Simla,2018,Qtr 3,August,22,C001
+B-25759,Sikkim,Gangtok,2018,Qtr 3,August,23,C007
+B-25760,Goa,Goa,2018,Qtr 3,August,24,C005
+B-25761,Uttar Pradesh,Mathura,2018,Qtr 3,August,25,C007
+B-25762,Madhya Pradesh,Indore,2018,Qtr 3,August,26,C005
+B-25763,Gujarat,Ahmedabad,2018,Qtr 3,August,27,C002
+B-25764,Maharashtra,Pune,2018,Qtr 3,August,28,C003
+B-25765,Madhya Pradesh,Bhopal,2018,Qtr 3,August,29,C002
+B-25766,Rajasthan,Jaipur,2018,Qtr 3,August,30,C008
+B-25767,West Bengal,Kolkata,2018,Qtr 3,August,31,C001
+B-25768,Karnataka,Bangalore,2018,Qtr 3,September,1,C005
+B-25769,Maharashtra,Mumbai,2018,Qtr 3,September,2,C004
+B-25770,Madhya Pradesh,Indore,2018,Qtr 3,September,2,C005
+B-25771,Uttar Pradesh,Lucknow,2018,Qtr 3,September,2,C008
+B-25772,Bihar,Patna,2018,Qtr 3,September,2,C001
+B-25773,Kerala,Thiruvananthapuram,2018,Qtr 3,September,6,C006
+B-25774,Punjab,Chandigarh,2018,Qtr 3,September,7,C001
+B-25775,Haryana,Chandigarh,2018,Qtr 3,September,8,C005
+B-25776,Maharashtra,Mumbai,2018,Qtr 3,September,9,C008
+B-25777,Madhya Pradesh,Indore,2018,Qtr 3,September,10,C009
+B-25778,Maharashtra,Mumbai,2018,Qtr 3,September,11,C004
+B-25779,Maharashtra,Pune,2018,Qtr 3,September,12,C001
+B-25780,Andhra Pradesh,Hyderabad,2018,Qtr 3,September,13,C006
+B-25781,Gujarat,Ahmedabad,2018,Qtr 3,September,14,C009
+B-25782,Maharashtra,Mumbai,2018,Qtr 3,September,15,C001
+B-25783,Madhya Pradesh,Indore,2018,Qtr 3,September,15,C009
+B-25784,Rajasthan,Jaipur,2018,Qtr 3,September,15,C001
+B-25785,West Bengal,Kolkata,2018,Qtr 3,September,15,C002
+B-25786,Uttar Pradesh,Mathura,2018,Qtr 3,September,19,C009
+B-25787,Jammu and Kashmir,Kashmir,2018,Qtr 3,September,20,C001
+B-25788,Tamil Nadu,Chennai,2018,Qtr 3,September,21,C001
+B-25789,Uttar Pradesh,Lucknow,2018,Qtr 3,September,22,C007
+B-25790,Bihar,Patna,2018,Qtr 3,September,23,C001
+B-25791,Kerala,Thiruvananthapuram,2018,Qtr 3,September,24,C002
+B-25792,Maharashtra,Mumbai,2018,Qtr 3,September,24,C006
+B-25793,Madhya Pradesh,Indore,2018,Qtr 3,September,24,C001
+B-25794,Himachal Pradesh,Simla,2018,Qtr 3,September,24,C001
+B-25795,Sikkim,Gangtok,2018,Qtr 3,September,24,C009
+B-25796,Maharashtra,Mumbai,2018,Qtr 3,September,24,C005
+B-25797,Madhya Pradesh,Indore,2018,Qtr 3,September,30,C005
+B-25798,Andhra Pradesh,Hyderabad,2018,Qtr 4,October,1,C004
+B-25799,Gujarat,Ahmedabad,2018,Qtr 4,October,1,C003
+B-25800,Maharashtra,Pune,2018,Qtr 4,October,1,C002
+B-25801,Madhya Pradesh,Bhopal,2018,Qtr 4,October,1,C004
+B-25802,Maharashtra,Mumbai,2018,Qtr 4,October,5,C008
+B-25803,Madhya Pradesh,Indore,2018,Qtr 4,October,5,C009
+B-25804,Karnataka,Bangalore,2018,Qtr 4,October,5,C004
+B-25805,Maharashtra,Mumbai,2018,Qtr 4,October,5,C008
+B-25806,Madhya Pradesh,Indore,2018,Qtr 4,October,6,C005
+B-25807,Uttar Pradesh,Lucknow,2018,Qtr 4,October,7,C007
+B-25808,Bihar,Patna,2018,Qtr 4,October,8,C007
+B-25809,Kerala,Thiruvananthapuram,2018,Qtr 4,October,9,C003
+B-25810,Punjab,Chandigarh,2018,Qtr 4,October,10,C004
+B-25811,Maharashtra,Mumbai,2018,Qtr 4,October,10,C001
+B-25812,Madhya Pradesh,Indore,2018,Qtr 4,October,10,C003
+B-25813,Maharashtra,Mumbai,2018,Qtr 4,October,10,C005
+B-25814,Madhya Pradesh,Indore,2018,Qtr 4,October,10,C006
+B-25815,Nagaland,Kohima,2018,Qtr 4,October,10,C005
+B-25816,Andhra Pradesh,Hyderabad,2018,Qtr 4,October,12,C003
+B-25817,Maharashtra,Mumbai,2018,Qtr 4,October,13,C003
+B-25818,Madhya Pradesh,Indore,2018,Qtr 4,October,14,C002
+B-25819,Madhya Pradesh,Bhopal,2018,Qtr 4,October,15,C003
+B-25820,Rajasthan,Jaipur,2018,Qtr 4,October,16,C008
+B-25821,West Bengal,Kolkata,2018,Qtr 4,October,16,C009
+B-25822,Karnataka,Bangalore,2018,Qtr 4,October,18,C007
+B-25823,Maharashtra,Mumbai,2018,Qtr 4,October,18,C006
+B-25824,Madhya Pradesh,Indore,2018,Qtr 4,October,20,C002
+B-25825,Madhya Pradesh,Indore,2018,Qtr 4,October,21,C005
+B-25826,Maharashtra,Mumbai,2018,Qtr 4,October,22,C006
+B-25827,Madhya Pradesh,Indore,2018,Qtr 4,October,23,C007
+B-25828,Punjab,Chandigarh,2018,Qtr 4,October,24,C005
+B-25829,Haryana,Chandigarh,2018,Qtr 4,October,25,C001
+B-25830,Himachal Pradesh,Simla,2018,Qtr 4,October,26,C004
+B-25831,Sikkim,Gangtok,2018,Qtr 4,October,27,C004
+B-25832,Maharashtra,Mumbai,2018,Qtr 4,October,28,C009
+B-25833,Madhya Pradesh,Indore,2018,Qtr 4,October,29,C005
+B-25834,Andhra Pradesh,Hyderabad,2018,Qtr 4,October,29,C004
+B-25835,Gujarat,Ahmedabad,2018,Qtr 4,October,29,C007
+B-25836,Maharashtra,Pune,2018,Qtr 4,October,29,C003
+B-25837,Maharashtra,Mumbai,2018,Qtr 4,October,29,C008
+B-25838,Madhya Pradesh,Indore,2018,Qtr 4,October,29,C008
+B-25839,West Bengal,Kolkata,2018,Qtr 4,October,30,C004
+B-25840,Karnataka,Bangalore,2018,Qtr 4,October,31,C002
+B-25841,Maharashtra,Mumbai,2018,Qtr 4,November,1,C004
+B-25842,Maharashtra,Pune,2018,Qtr 4,November,2,C004
+B-25843,Maharashtra,Mumbai,2018,Qtr 4,November,3,C006
+B-25844,Madhya Pradesh,Indore,2018,Qtr 4,November,3,C008
+B-25845,Kerala,Thiruvananthapuram,2018,Qtr 4,November,3,C003
+B-25846,Punjab,Chandigarh,2018,Qtr 4,November,3,C005
+B-25847,Haryana,Chandigarh,2018,Qtr 4,November,3,C008
+B-25848,Himachal Pradesh,Simla,2018,Qtr 4,November,3,C009
+B-25849,Sikkim,Gangtok,2018,Qtr 4,November,4,C001
+B-25850,Goa,Goa,2018,Qtr 4,November,5,C003
+B-25851,Nagaland,Kohima,2018,Qtr 4,November,6,C003
+B-25852,Andhra Pradesh,Hyderabad,2018,Qtr 4,November,7,C004
+B-25853,Gujarat,Ahmedabad,2018,Qtr 4,November,8,C004
+B-25854,Maharashtra,Pune,2018,Qtr 4,November,8,C004
+B-25855,Madhya Pradesh,Bhopal,2018,Qtr 4,November,8,C009
+B-25856,Maharashtra,Mumbai,2018,Qtr 4,November,10,C003
+B-25857,Madhya Pradesh,Indore,2018,Qtr 4,November,10,C004
+B-25858,Maharashtra,Mumbai,2018,Qtr 4,November,13,C006
+B-25859,Madhya Pradesh,Indore,2018,Qtr 4,November,14,C006
+B-25860,Tamil Nadu,Chennai,2018,Qtr 4,November,15,C009
+B-25861,Uttar Pradesh,Lucknow,2018,Qtr 4,November,15,C004
+B-25862,Bihar,Patna,2018,Qtr 4,November,15,C002
+B-25863,Kerala,Thiruvananthapuram,2018,Qtr 4,November,15,C008
+B-25864,Maharashtra,Mumbai,2018,Qtr 4,November,15,C007
+B-25865,Madhya Pradesh,Indore,2018,Qtr 4,November,15,C005
+B-25866,Himachal Pradesh,Simla,2018,Qtr 4,November,16,C002
+B-25867,Sikkim,Gangtok,2018,Qtr 4,November,17,C004
+B-25868,Goa,Goa,2018,Qtr 4,November,18,C001
+B-25869,Nagaland,Kohima,2018,Qtr 4,November,19,C002
+B-25870,Andhra Pradesh,Hyderabad,2018,Qtr 4,November,20,C008
+B-25871,Gujarat,Surat,2018,Qtr 4,November,21,C006
+B-25872,Maharashtra,Mumbai,2018,Qtr 4,November,22,C009
+B-25873,Madhya Pradesh,Indore,2018,Qtr 4,November,23,C003
+B-25874,Rajasthan,Udaipur,2018,Qtr 4,November,24,C001
+B-25875,Uttar Pradesh,Prayagraj,2018,Qtr 4,November,24,C006
+B-25876,Punjab,Amritsar,2018,Qtr 4,November,24,C005
+B-25877,Gujarat,Surat,2018,Qtr 4,November,24,C005
+B-25878,Maharashtra,Mumbai,2018,Qtr 4,November,24,C003
+B-25879,Madhya Pradesh,Indore,2018,Qtr 4,November,24,C008
+B-25880,Rajasthan,Udaipur,2018,Qtr 4,November,24,C002
+B-25881,Uttar Pradesh,Mathura,2018,Qtr 4,November,25,C001
+B-25882,Punjab,Amritsar,2018,Qtr 4,November,26,C008
+B-25883,Gujarat,Surat,2018,Qtr 4,November,27,C003
+B-25884,Maharashtra,Mumbai,2018,Qtr 4,November,28,C002
+B-25885,Madhya Pradesh,Indore,2018,Qtr 4,November,28,C009
+B-25886,Rajasthan,Udaipur,2018,Qtr 4,November,28,C003
+B-25887,Uttar Pradesh,Prayagraj,2018,Qtr 4,December,1,C003
+B-25888,Punjab,Amritsar,2018,Qtr 4,December,2,C006
+B-25889,Gujarat,Surat,2018,Qtr 4,December,3,C005
+B-25890,Maharashtra,Mumbai,2018,Qtr 4,December,4,C001
+B-25891,Madhya Pradesh,Indore,2018,Qtr 4,December,4,C004
+B-25892,Rajasthan,Udaipur,2018,Qtr 4,December,4,C003
+B-25893,Uttar Pradesh,Mathura,2018,Qtr 4,December,4,C001
+B-25894,Punjab,Amritsar,2018,Qtr 4,December,4,C001
+B-25895,Gujarat,Surat,2018,Qtr 4,December,4,C002
+B-25896,Maharashtra,Mumbai,2018,Qtr 4,December,5,C002
+B-25897,Madhya Pradesh,Indore,2018,Qtr 4,December,6,C004
+B-25898,Rajasthan,Udaipur,2018,Qtr 4,December,7,C003
+B-25899,Uttar Pradesh,Prayagraj,2018,Qtr 4,December,8,C004
+B-25900,Punjab,Amritsar,2018,Qtr 4,December,9,C004
+B-25901,Gujarat,Surat,2018,Qtr 4,December,10,C005
+B-25902,Maharashtra,Mumbai,2018,Qtr 4,December,10,C006
+B-25903,Madhya Pradesh,Indore,2018,Qtr 4,December,10,C006
+B-25904,Delhi,Delhi,2018,Qtr 4,December,10,C005
+B-25905,Delhi,Delhi,2018,Qtr 4,December,11,C001
+B-25906,Delhi,Delhi,2018,Qtr 4,December,11,C001
+B-25907,Madhya Pradesh,Bhopal,2018,Qtr 4,December,11,C009
+B-25908,Delhi,Delhi,2018,Qtr 4,December,12,C007
+B-25909,Maharashtra,Pune,2018,Qtr 4,December,13,C008
+B-25910,Delhi,Delhi,2018,Qtr 4,December,14,C004
+B-25911,Madhya Pradesh,Bhopal,2018,Qtr 4,December,15,C005
+B-25912,Delhi,Delhi,2018,Qtr 4,December,16,C007
+B-25913,Delhi,Delhi,2018,Qtr 4,December,17,C002
+B-25914,Delhi,Delhi,2018,Qtr 4,December,18,C008
+B-25915,Punjab,Amritsar,2018,Qtr 4,December,19,C004
+B-25916,Gujarat,Surat,2018,Qtr 4,December,20,C003
+B-25917,Maharashtra,Mumbai,2018,Qtr 4,December,21,C002
+B-25918,Madhya Pradesh,Indore,2018,Qtr 4,December,22,C005
+B-25919,Rajasthan,Udaipur,2018,Qtr 4,December,23,C001
+B-25920,Uttar Pradesh,Prayagraj,2018,Qtr 4,December,24,C009
+B-25921,Punjab,Amritsar,2018,Qtr 4,December,25,C006
+B-25922,Gujarat,Surat,2018,Qtr 4,December,26,C008
+B-25923,Maharashtra,Mumbai,2018,Qtr 4,December,27,C005
+B-25924,Karnataka,Bangalore,2018,Qtr 4,December,28,C002
+B-25925,Maharashtra,Mumbai,2018,Qtr 4,December,29,C002
+B-25926,Madhya Pradesh,Indore,2018,Qtr 4,December,30,C005
+B-25927,Uttar Pradesh,Lucknow,2018,Qtr 4,December,31,C003
+B-25928,Bihar,Patna,2018,Qtr 1,January,1,C005
+B-25929,Kerala,Thiruvananthapuram,2018,Qtr 1,January,2,C004
+B-25930,Punjab,Chandigarh,2018,Qtr 1,January,3,C006
+B-25931,Maharashtra,Mumbai,2018,Qtr 1,January,4,C009
+B-25932,Madhya Pradesh,Indore,2018,Qtr 1,January,4,C009
+B-25933,Maharashtra,Mumbai,2018,Qtr 1,January,4,C007
+B-25934,Madhya Pradesh,Indore,2018,Qtr 1,January,4,C009
+B-25935,Nagaland,Kohima,2018,Qtr 1,January,4,C005
+B-25936,Punjab,Chandigarh,2018,Qtr 1,January,5,C007
+B-25937,Haryana,Chandigarh,2018,Qtr 1,January,5,C003
+B-25938,Himachal Pradesh,Simla,2018,Qtr 1,January,5,C008
+B-25939,Sikkim,Gangtok,2018,Qtr 1,January,5,C003
+B-25940,Goa,Goa,2018,Qtr 1,January,6,C007
+B-25941,Nagaland,Kohima,2018,Qtr 1,January,7,C004
+B-25942,Andhra Pradesh,Hyderabad,2018,Qtr 1,January,8,C001
+B-25943,Gujarat,Ahmedabad,2018,Qtr 1,January,9,C006
+B-25944,Maharashtra,Pune,2018,Qtr 1,January,10,C003
+B-25945,Madhya Pradesh,Indore,2018,Qtr 1,January,11,C009
+B-25946,Andhra Pradesh,Hyderabad,2018,Qtr 1,January,12,C004
+B-25947,Gujarat,Ahmedabad,2018,Qtr 1,January,13,C009
+B-25948,Maharashtra,Pune,2018,Qtr 1,January,13,C009
+B-25949,Maharashtra,Mumbai,2018,Qtr 1,January,13,C003
+B-25950,Madhya Pradesh,Indore,2018,Qtr 1,January,13,C004
+B-25951,West Bengal,Kolkata,2018,Qtr 1,January,13,C001
+B-25952,Madhya Pradesh,Indore,2018,Qtr 1,January,13,C004
+B-25953,Andhra Pradesh,Hyderabad,2018,Qtr 1,January,14,C004
+B-25954,Gujarat,Ahmedabad,2018,Qtr 1,January,14,C003
+B-25955,Maharashtra,Pune,2018,Qtr 1,January,16,C009
+B-25956,Maharashtra,Mumbai,2018,Qtr 1,January,17,C008
+B-25957,Madhya Pradesh,Indore,2018,Qtr 1,January,18,C001
+B-25958,West Bengal,Kolkata,2018,Qtr 1,January,18,C002
+B-25959,Madhya Pradesh,Indore,2018,Qtr 1,January,18,C007
+B-25960,Andhra Pradesh,Hyderabad,2018,Qtr 1,January,18,C005
+B-25961,Gujarat,Ahmedabad,2018,Qtr 1,January,18,C001
+B-25962,Maharashtra,Pune,2018,Qtr 1,January,19,C002
+B-25963,Maharashtra,Mumbai,2018,Qtr 1,January,19,C004
+B-25964,Maharashtra,Pune,2018,Qtr 1,January,20,C008
+B-25965,West Bengal,Kolkata,2018,Qtr 1,January,21,C001
+B-25966,Rajasthan,Udaipur,2018,Qtr 1,January,21,C001
+B-25967,Uttar Pradesh,Prayagraj,2018,Qtr 1,January,21,C005
+B-25968,Punjab,Amritsar,2018,Qtr 1,January,21,C004
+B-25969,Gujarat,Surat,2018,Qtr 1,January,21,C005
+B-25970,Maharashtra,Mumbai,2018,Qtr 1,January,22,C005
+B-25971,Madhya Pradesh,Indore,2018,Qtr 1,January,22,C008
+B-25972,Rajasthan,Udaipur,2018,Qtr 1,January,23,C005
+B-25973,Uttar Pradesh,Mathura,2018,Qtr 1,January,24,C002
+B-25974,Rajasthan,Udaipur,2018,Qtr 1,January,25,C007
+B-25975,Uttar Pradesh,Prayagraj,2018,Qtr 1,January,25,C003
+B-25976,Punjab,Amritsar,2018,Qtr 1,January,25,C004
+B-25977,Gujarat,Surat,2018,Qtr 1,January,27,C001
+B-25978,Maharashtra,Mumbai,2018,Qtr 1,January,27,C003
+B-25979,Madhya Pradesh,Indore,2018,Qtr 1,January,27,C002
+B-25980,Rajasthan,Udaipur,2018,Qtr 1,January,27,C009
+B-25981,Delhi,Delhi,2018,Qtr 1,January,28,C004
+B-25982,Delhi,Delhi,2018,Qtr 1,January,29,C007
+B-25983,Delhi,Delhi,2018,Qtr 1,January,30,C004
+B-25984,Delhi,Delhi,2018,Qtr 1,January,30,C005
+B-25985,Madhya Pradesh,Indore,2018,Qtr 1,January,31,C006
+B-25986,Rajasthan,Udaipur,2018,Qtr 1,January,31,C006
+B-25987,Delhi,Delhi,2018,Qtr 1,January,31,C008
+B-25988,Delhi,Delhi,2018,Qtr 1,January,31,C009
+B-25989,Delhi,Delhi,2018,Qtr 1,February,1,C009
+B-25990,Delhi,Delhi,2018,Qtr 1,February,2,C007
+B-25991,Madhya Pradesh,Indore,2018,Qtr 1,February,3,C007
+B-25992,Rajasthan,Udaipur,2018,Qtr 1,February,3,C009
+B-25993,Delhi,Delhi,2018,Qtr 1,February,3,C009
+B-25994,Delhi,Delhi,2018,Qtr 1,February,3,C004
+B-25995,Delhi,Delhi,2018,Qtr 1,February,4,C002
+B-25996,Delhi,Delhi,2018,Qtr 1,February,4,C001
+B-25997,Maharashtra,Pune,2018,Qtr 1,February,4,C006
+B-25998,Rajasthan,Udaipur,2018,Qtr 1,February,4,C005
+B-25999,Delhi,Delhi,2018,Qtr 1,February,5,C006
+B-26000,Delhi,Delhi,2018,Qtr 1,February,6,C002
+B-26001,Delhi,Delhi,2018,Qtr 1,February,7,C001
+B-26002,Delhi,Delhi,2018,Qtr 1,February,8,C002
+B-26003,Madhya Pradesh,Bhopal,2018,Qtr 1,February,8,C007
+B-26004,Rajasthan,Jaipur,2018,Qtr 1,February,8,C004
+B-26005,West Bengal,Kolkata,2018,Qtr 1,February,8,C007
+B-26006,Karnataka,Bangalore,2018,Qtr 1,February,9,C007
+B-26007,Jammu and Kashmir,Kashmir,2018,Qtr 1,February,9,C003
+B-26008,Tamil Nadu,Chennai,2018,Qtr 1,February,9,C005
+B-26009,Uttar Pradesh,Lucknow,2018,Qtr 1,February,10,C007
+B-26010,Bihar,Patna,2018,Qtr 1,February,11,C006
+B-26011,Gujarat,Ahmedabad,2018,Qtr 1,February,12,C009
+B-26012,Maharashtra,Pune,2018,Qtr 1,February,13,C001
+B-26013,Madhya Pradesh,Bhopal,2018,Qtr 1,February,13,C006
+B-26014,Rajasthan,Jaipur,2018,Qtr 1,February,13,C005
+B-26015,West Bengal,Kolkata,2018,Qtr 1,February,14,C001
+B-26016,Karnataka,Bangalore,2018,Qtr 1,February,14,C002
+B-26017,Jammu and Kashmir,Kashmir,2018,Qtr 1,February,14,C001
+B-26018,Tamil Nadu,Chennai,2018,Qtr 1,February,14,C005
+B-26019,Uttar Pradesh,Lucknow,2018,Qtr 1,February,15,C002
+B-26020,Bihar,Patna,2018,Qtr 1,February,16,C002
+B-26021,Kerala,Thiruvananthapuram,2018,Qtr 1,February,17,C001
+B-26022,Punjab,Chandigarh,2018,Qtr 1,February,18,C008
+B-26023,Haryana,Chandigarh,2018,Qtr 1,February,19,C006
+B-26024,Himachal Pradesh,Simla,2018,Qtr 1,February,19,C004
+B-26025,Sikkim,Gangtok,2018,Qtr 1,February,19,C007
+B-26026,Goa,Goa,2018,Qtr 1,February,19,C009
+B-26027,Nagaland,Kohima,2018,Qtr 1,February,20,C007
+B-26028,Andhra Pradesh,Hyderabad,2018,Qtr 1,February,20,C005
+B-26029,Gujarat,Ahmedabad,2018,Qtr 1,February,20,C003
+B-26030,Maharashtra,Pune,2018,Qtr 1,February,21,C008
+B-26031,Madhya Pradesh,Bhopal,2018,Qtr 1,February,22,C006
+B-26032,Rajasthan,Jaipur,2018,Qtr 1,February,22,C008
+B-26033,West Bengal,Kolkata,2018,Qtr 1,February,22,C002
+B-26034,Karnataka,Bangalore,2018,Qtr 1,February,23,C009
+B-26035,Jammu and Kashmir,Kashmir,2018,Qtr 1,February,23,C009
+B-26036,Maharashtra,Mumbai,2018,Qtr 1,February,23,C008
+B-26037,Madhya Pradesh,Indore,2018,Qtr 1,February,23,C003
+B-26038,Bihar,Patna,2018,Qtr 1,February,24,C003
+B-26039,Kerala,Thiruvananthapuram,2018,Qtr 1,February,25,C006
+B-26040,Punjab,Chandigarh,2018,Qtr 1,February,26,C002
+B-26041,Haryana,Chandigarh,2018,Qtr 1,February,27,C003
+B-26042,Himachal Pradesh,Simla,2018,Qtr 1,February,28,C001
+B-26043,Sikkim,Gangtok,2018,Qtr 1,March,1,C001
+B-26044,Goa,Goa,2018,Qtr 1,March,2,C009
+B-26045,Nagaland,Kohima,2018,Qtr 1,March,3,C008
+B-26046,Maharashtra,Mumbai,2018,Qtr 1,March,4,C006
+B-26047,Madhya Pradesh,Indore,2018,Qtr 1,March,4,C002
+B-26048,Maharashtra,Pune,2018,Qtr 1,March,4,C009
+B-26049,Madhya Pradesh,Bhopal,2018,Qtr 1,March,5,C007
+B-26050,Rajasthan,Jaipur,2018,Qtr 1,March,6,C008
+B-26051,West Bengal,Kolkata,2018,Qtr 1,March,7,C008
+B-26052,Karnataka,Bangalore,2018,Qtr 1,March,8,C006
+B-26053,Jammu and Kashmir,Kashmir,2018,Qtr 1,March,9,C004
+B-26054,Maharashtra,Mumbai,2018,Qtr 1,March,10,C004
+B-26055,Uttar Pradesh,Mathura,2018,Qtr 1,March,10,C005
+B-26056,Bihar,Patna,2018,Qtr 1,March,10,C002
+B-26057,Kerala,Thiruvananthapuram,2018,Qtr 1,March,10,C004
+B-26058,Punjab,Chandigarh,2018,Qtr 1,March,11,C005
+B-26059,Haryana,Chandigarh,2018,Qtr 1,March,12,C005
+B-26060,Maharashtra,Mumbai,2018,Qtr 1,March,13,C009
+B-26061,Madhya Pradesh,Indore,2018,Qtr 1,March,14,C009
+B-26062,Goa,Goa,2018,Qtr 1,March,15,C009
+B-26063,Nagaland,Kohima,2018,Qtr 1,March,15,C007
+B-26064,Maharashtra,Mumbai,2018,Qtr 1,March,16,C002
+B-26065,Madhya Pradesh,Indore,2018,Qtr 1,March,16,C009
+B-26066,Maharashtra,Pune,2018,Qtr 1,March,16,C009
+B-26067,Madhya Pradesh,Bhopal,2018,Qtr 1,March,16,C002
+B-26068,Rajasthan,Jaipur,2018,Qtr 1,March,16,C006
+B-26069,West Bengal,Kolkata,2018,Qtr 1,March,17,C004
+B-26070,Karnataka,Bangalore,2018,Qtr 1,March,18,C008
+B-26071,Jammu and Kashmir,Kashmir,2018,Qtr 1,March,19,C005
+B-26072,Maharashtra,Mumbai,2018,Qtr 1,March,20,C006
+B-26073,Madhya Pradesh,Indore,2018,Qtr 1,March,21,C004
+B-26074,Gujarat,Ahmedabad,2018,Qtr 1,March,21,C007
+B-26075,Maharashtra,Pune,2018,Qtr 1,March,21,C008
+B-26076,Madhya Pradesh,Bhopal,2018,Qtr 1,March,21,C009
+B-26077,Rajasthan,Jaipur,2018,Qtr 1,March,22,C002
+B-26078,West Bengal,Kolkata,2018,Qtr 1,March,22,C005
+B-26079,Karnataka,Bangalore,2018,Qtr 1,March,22,C007
+B-26080,Jammu and Kashmir,Kashmir,2018,Qtr 1,March,22,C009
+B-26081,Tamil Nadu,Chennai,2018,Qtr 1,March,22,C002
+B-26082,Uttar Pradesh,Lucknow,2018,Qtr 1,March,23,C002
+B-26083,Bihar,Patna,2018,Qtr 1,March,24,C007
+B-26084,Kerala,Thiruvananthapuram,2018,Qtr 1,March,25,C004
+B-26085,Punjab,Chandigarh,2018,Qtr 1,March,26,C004
+B-26086,Haryana,Chandigarh,2018,Qtr 1,March,26,C004
+B-26087,Himachal Pradesh,Simla,2018,Qtr 1,March,26,C006
+B-26088,Sikkim,Gangtok,2018,Qtr 1,March,26,C006
+B-26089,Goa,Goa,2018,Qtr 1,March,26,C009
+B-26090,Nagaland,Kohima,2018,Qtr 1,March,27,C006
+B-26091,Andhra Pradesh,Hyderabad,2018,Qtr 1,March,27,C006
+B-26092,Gujarat,Ahmedabad,2018,Qtr 1,March,27,C001
+B-26093,Maharashtra,Pune,2018,Qtr 1,March,27,C003
+B-26094,Madhya Pradesh,Bhopal,2018,Qtr 1,March,27,C001
+B-26095,Rajasthan,Jaipur,2018,Qtr 1,March,28,C008
+B-26096,West Bengal,Kolkata,2018,Qtr 1,March,28,C007
+B-26097,Karnataka,Bangalore,2018,Qtr 1,March,28,C008
+B-26098,Jammu and Kashmir,Kashmir,2018,Qtr 1,March,29,C006
+B-26099,Maharashtra,Mumbai,2018,Qtr 1,March,30,C001
+B-26100,Madhya Pradesh,Indore,2018,Qtr 1,March,31,C003

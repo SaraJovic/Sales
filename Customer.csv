@@ -1,0 +1,11 @@
+﻿CustomerID,Name,Address,Age,Type,AgeGroup,AverageOrderAmount,TotalOrders,TotalProfit
+C001,Marko Jovanovic,Beograd,25,Individual,Young Adult,279.5442176870748,57,1971
+C002,Jelena Petrovic,Novi Sad,53,SmallBiz,Senior,274.34615384615387,45,3540
+C003,Ivan Nikolic,Nis,40,Corporate,Adult,257.92090395480227,52,3551
+C004,Ana Kovacevic,Kragujevac,54,SmallBiz,Senior,330.45081967213116,68,6344
+C005,Stefan Ilic,Subotica,59,Individual,Senior,366.45454545454544,62,2296
+C006,Milica Stankovic,Zrenjanin,43,Corporate,Adult,275.9122807017544,54,3548
+C007,Nikola Pavlovic,Cacak,53,Individual,Senior,232.01438848920864,51,5695
+C008,Tamara Lukic,Sombor,20,SmallBiz,Young Adult,256.60493827160496,51,5512
+C009,Lazar Djordjevic,Loznica,43,Corporate,Adult,322.8181818181818,60,4506
+C010,Katarina Simic,Pancevo,33,SmallBiz,Adult,,,
